@@ -19,7 +19,9 @@ I'm also an avid reader, gadget geek, and healthy AI skeptic. I'm based in Calif
 # Resume
 
 **Senior Technical Writer**
+
 Leica Biosystems
+
 February 2026 - Present
 
 - Lead technical documentation lifecycle as sole technical writer for multiple projects, from initial drafts through final approval and signature collection.
@@ -30,7 +32,9 @@ February 2026 - Present
 - Serve as primary documentation owner for assigned projects, maintaining version control and ensuring timely delivery of critical project materials.
 
 **Staff Technical Writer**
+
 Strata Identity
+
 November 2022-2025
 
 - Led documentation strategy as the sole technical writer across the organization, establishing processes, information architecture, and standards for high-quality user documentation. 
@@ -40,7 +44,9 @@ November 2022-2025
 - Authored high-visibility, SEO-friendly blog posts on Microsoft Entra ID and AWS partnerships, demonstrating thought leadership and community engagement.
 
 **Staff Technical Writer**
+
 Okta
+
 October 2021 - November 2022
 
 - Managed product documentation for multiple projects, such as Universal Directory, Active Directory, and Azure Integration.
@@ -49,7 +55,9 @@ October 2021 - November 2022
 - Regularly updated content and optimized help pages and CSS styling for localization, inclusive language, and DITA migration.
 
 **Senior Technical Writer**
+
 BD
+
 April 2020 - April 2021
 
 - Developed and edited both end-user and internal documentation for BD's Infusion and Dispensing product lines, covering biotech hardware and software in the healthcare sector.
@@ -58,7 +66,9 @@ April 2020 - April 2021
 - Updated product labeling with Adobe Illustrator, enhancing visual communication and user understanding.
 
 **Technical Writer**
+
 Optum
+
 June 2008 - January 2020
 
 - Designed and maintained online help systems for SaaS products using tools such as MadCap Flare, RoboHelp, Adobe Dreamweaver, among others.
